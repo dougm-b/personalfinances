@@ -4,7 +4,7 @@
       "id": 1,
       "name": "Millennium bcp",
       "type": "À ordem",
-      "balance": -333.06,
+      "balance": -1533.06,
       "updatedAt": 1790854539576
     },
     {
@@ -300,9 +300,31 @@
       "accountId": 1,
       "applied": true,
       "ts": 1795620174181
+    },
+    {
+      "id": 31,
+      "desc": "Pagamento empréstimo Deny e Mauricio (Dez 2026)",
+      "kind": "expense",
+      "amount": -600,
+      "date": "2026-12-15",
+      "category": "Casa",
+      "accountId": 1,
+      "applied": true,
+      "ts": 1797726529547
+    },
+    {
+      "id": 32,
+      "desc": "Pagamento empréstimo Deny e Mauricio (Dez 2026)",
+      "kind": "expense",
+      "amount": -600,
+      "date": "2026-12-01",
+      "category": "Casa",
+      "accountId": 1,
+      "applied": true,
+      "ts": 1797726529547
     }
   ],
-  "nextTxId": 31,
+  "nextTxId": 33,
   "recurringBills": [
     {
       "id": 1,
@@ -807,14 +829,14 @@
           "amount": 300,
           "from": "2025-03",
           "to": "2026-02",
-          "chargedUntil": "2026-11"
+          "chargedUntil": "2026-12"
         },
         {
           "id": 2,
           "amount": 600,
           "from": "2026-03",
           "to": "2026-12",
-          "chargedUntil": "2026-11",
+          "chargedUntil": "2026-12",
           "accountId": 1,
           "day": 15
         },
@@ -824,7 +846,7 @@
           "from": "2026-12",
           "to": "2026-12",
           "accountId": 1,
-          "chargedUntil": "2026-11"
+          "chargedUntil": "2026-12"
         },
         {
           "id": 4,
@@ -832,7 +854,7 @@
           "from": "2027-01",
           "to": "2029-09",
           "accountId": 1,
-          "chargedUntil": "2026-11"
+          "chargedUntil": "2026-12"
         }
       ],
       "nextPlanId": 5,
@@ -989,6 +1011,14 @@
     "plan:2|2026-11": {
       "txId": 30,
       "when": 1795620174181
+    },
+    "plan:2|2026-12": {
+      "txId": 31,
+      "when": 1797726529547
+    },
+    "plan:3|2026-12": {
+      "txId": 32,
+      "when": 1797726529547
     }
   },
   "settings": {
